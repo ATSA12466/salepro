@@ -1,0 +1,102 @@
+/* src/App.css */
+
+/* General body and layout */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* Header/AppBar styles */
+.MuiAppBar-root {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Drawer styles */
+.MuiDrawer-paper {
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+}
+
+.MuiListItem-root.Mui-selected,
+.MuiListItem-root:hover {
+  background-color: rgba(101, 115, 255, 0.1);
+}
+
+/* Main content area */
+main {
+  padding: 24px;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+/* Table styles */
+.MuiTableCell-root {
+  font-size: 0.95rem;
+}
+
+.MuiTableHead-root {
+  background-color: #f0f0f0;
+}
+
+.MuiTableRow-root:hover {
+  background-color: rgba(37, 117, 252, 0.05);
+}
+
+/* Buttons */
+.MuiButton-containedPrimary {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+  font-weight: bold;
+  text-transform: none;
+}
+
+.MuiButton-containedSecondary {
+  background: #ff5252;
+  color: white;
+  font-weight: bold;
+  text-transform: none;
+}
+
+/* TextField styles */
+.MuiOutlinedInput-root {
+  background-color: #fff;
+}
+
+/* Login page specific */
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+}
+
+.login-paper {
+  padding: 32px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 400px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Typography adjustments */
+h2, h3, h4, h5 {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  main {
+    padding: 12px;
+  }
+
+  .MuiTableCell-root {
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,193 @@
+[debug] [2025-11-22T20:38:00.494Z] ----------------------------------------------------------------------
+[debug] [2025-11-22T20:38:00.498Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\amans\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start
+[debug] [2025-11-22T20:38:00.499Z] CLI Version:   14.26.0
+[debug] [2025-11-22T20:38:00.499Z] Platform:      win32
+[debug] [2025-11-22T20:38:00.499Z] Node Version:  v24.11.1
+[debug] [2025-11-22T20:38:00.500Z] Time:          Sat Nov 22 2025 20:38:00 GMT+0000 (Greenwich Mean Time)
+[debug] [2025-11-22T20:38:00.500Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-22T20:38:00.917Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-22T20:38:00.918Z] > authorizing via signed-in user (amansiahsolomon@gmail.com)
+[debug] [2025-11-22T20:38:01.233Z] openjdk version "17.0.17" 2025-10-21
+
+[debug] [2025-11-22T20:38:01.234Z] OpenJDK Runtime Environment Temurin-17.0.17+10 (build 17.0.17+10)
+OpenJDK 64-Bit Server VM Temurin-17.0.17+10 (build 17.0.17+10, mixed mode, sharing)
+
+[debug] [2025-11-22T20:38:01.270Z] Parsed Java major version: 17
+[warn] !!  emulators: firebase-tools will drop support for Java version < 21 soon in firebase-tools@15. Please install a JDK at version 21 or above to get a compatible runtime. 
+[info] i  emulators: Starting emulators: auth, firestore, dataconnect {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: auth, firestore, dataconnect"}}
+[debug] [2025-11-22T20:38:01.339Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-22T20:38:01.339Z] [auth] Authentication Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-22T20:38:01.339Z] [firestore] Firestore Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-22T20:38:01.339Z] [firestore.websocket] websocket server for firestore only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-22T20:38:01.339Z] [dataconnect.postgres] postgres server for dataconnect only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-22T20:38:01.339Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}],"dataconnect":[{"address":"127.0.0.1","family":"IPv4","port":9399},{"address":"::1","family":"IPv6","port":9399}],"dataconnect.postgres":[{"address":"127.0.0.1","family":"IPv4","port":5432}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2025-11-22T20:38:01.351Z] Emulator locator file path: C:\Users\amans\AppData\Local\Temp\hub-myport-c3a85.json
+[debug] [2025-11-22T20:38:01.352Z] [hub] writing locator at C:\Users\amans\AppData\Local\Temp\hub-myport-c3a85.json
+[debug] [2025-11-22T20:38:01.377Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-11-22T20:38:01.377Z] Ignoring unsupported arg: single_project_mode_error {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: single_project_mode_error"}}
+[debug] [2025-11-22T20:38:01.378Z] Starting Firestore Emulator with command {"binary":"java","args":["-Dgoogle.cloud_firestore.debug_log_level=FINE","-Duser.language=en","-jar","C:\\Users\\amans\\.cache\\firebase\\emulators\\cloud-firestore-emulator-v1.19.8.jar","--host","127.0.0.1","--port",8080,"--websocket_port",9150,"--project_id","myport-c3a85","--rules","C:\\Users\\amans\\Desktop\\salesPro\\firestore.rules","--single_project_mode",true],"optionalArgs":["port","webchannel_port","host","rules","websocket_port","functions_emulator","seed_from_export","project_id","single_project_mode"],"joinArgs":false,"shell":false,"port":8080} {"metadata":{"emulator":{"name":"firestore"},"message":"Starting Firestore Emulator with command {\"binary\":\"java\",\"args\":[\"-Dgoogle.cloud_firestore.debug_log_level=FINE\",\"-Duser.language=en\",\"-jar\",\"C:\\\\Users\\\\amans\\\\.cache\\\\firebase\\\\emulators\\\\cloud-firestore-emulator-v1.19.8.jar\",\"--host\",\"127.0.0.1\",\"--port\",8080,\"--websocket_port\",9150,\"--project_id\",\"myport-c3a85\",\"--rules\",\"C:\\\\Users\\\\amans\\\\Desktop\\\\salesPro\\\\firestore.rules\",\"--single_project_mode\",true],\"optionalArgs\":[\"port\",\"webchannel_port\",\"host\",\"rules\",\"websocket_port\",\"functions_emulator\",\"seed_from_export\",\"project_id\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":8080}"}}
+[info] i  firestore: Firestore Emulator logging to firestore-debug.log {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator logging to \u001b[1mfirestore-debug.log\u001b[22m"}}
+[debug] [2025-11-22T20:38:04.946Z] Nov 22, 2025 8:38:04 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketServer start
+INFO: Started WebSocket server on ws://127.0.0.1:9150
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 22, 2025 8:38:04 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketServer start\r\nINFO: Started WebSocket server on ws://127.0.0.1:9150\r\n"}}
+[debug] [2025-11-22T20:38:05.024Z] API endpoint: http:// {"metadata":{"emulator":{"name":"firestore"},"message":"API endpoint: http://"}}
+[debug] [2025-11-22T20:38:05.025Z] 127.0.0.1:8080 {"metadata":{"emulator":{"name":"firestore"},"message":"127.0.0.1:8080"}}
+[debug] [2025-11-22T20:38:05.025Z] 
+ {"metadata":{"emulator":{"name":"firestore"},"message":"\n"}}
+[debug] [2025-11-22T20:38:05.026Z] If you are using a library that supports the FIRESTORE_EMULATOR_HOST environment variable, run:
+ {"metadata":{"emulator":{"name":"firestore"},"message":"If you are using a library that supports the FIRESTORE_EMULATOR_HOST environment variable, run:\r\n"}}
+[debug] [2025-11-22T20:38:05.026Z] 
+   export FIRESTORE_EMULATOR_HOST= {"metadata":{"emulator":{"name":"firestore"},"message":"\n   export FIRESTORE_EMULATOR_HOST="}}
+[debug] [2025-11-22T20:38:05.027Z] 127.0.0.1:8080 {"metadata":{"emulator":{"name":"firestore"},"message":"127.0.0.1:8080"}}
+[debug] [2025-11-22T20:38:05.027Z] 
+
+ {"metadata":{"emulator":{"name":"firestore"},"message":"\n\n"}}
+[debug] [2025-11-22T20:38:05.027Z] If you are running a Firestore in Datastore Mode project, run:
+ {"metadata":{"emulator":{"name":"firestore"},"message":"If you are running a Firestore in Datastore Mode project, run:\r\n"}}
+[debug] [2025-11-22T20:38:05.028Z] 
+   export DATASTORE_EMULATOR_HOST= {"metadata":{"emulator":{"name":"firestore"},"message":"\n   export DATASTORE_EMULATOR_HOST="}}
+[debug] [2025-11-22T20:38:05.032Z] 127.0.0.1:8080 {"metadata":{"emulator":{"name":"firestore"},"message":"127.0.0.1:8080"}}
+[debug] [2025-11-22T20:38:05.032Z] 
+
+ {"metadata":{"emulator":{"name":"firestore"},"message":"\n\n"}}
+[debug] [2025-11-22T20:38:05.033Z] Note: Support for Datastore Mode is in preview. If you encounter any bugs please file at https://github.com/firebase/firebase-tools/issues.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Note: Support for Datastore Mode is in preview. If you encounter any bugs please file at https://github.com/firebase/firebase-tools/issues.\r\n"}}
+[debug] [2025-11-22T20:38:05.033Z] Dev App Server is now running.
+
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dev App Server is now running.\n\r\n"}}
+[info] +  firestore: Firestore Emulator UI websocket is running on 9150. {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator UI websocket is running on 9150."}}
+[debug] [2025-11-22T20:38:18.376Z] defaultcredentials: writing to file C:\Users\amans\AppData\Roaming\firebase\amansiahsolomon_gmail_com_application_default_credentials.json
+[debug] [2025-11-22T20:38:18.662Z] I1122 20:38:18.620351   18408 control.go:94] [/emulator/salespro 0cea] UpdateResources(): done
+Main schema: sources: schema\schema.gql [679B] 
+Connector "example": sources: example\queries.gql [612B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1122 20:38:18.620351   18408 control.go:94] [/emulator/salespro 0cea] UpdateResources(): done\nMain schema: sources: schema\\schema.gql [679B] \nConnector \"example\": sources: example\\queries.gql [612B] \n"}}
+[debug] [2025-11-22T20:38:18.663Z] defaultcredentials: writing to file C:\Users\amans\AppData\Roaming\firebase\amansiahsolomon_gmail_com_application_default_credentials.json
+[debug] [2025-11-22T20:38:18.666Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-11-22T20:38:18.667Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-11-22T20:38:18.667Z] Starting Data Connect Emulator with command {"binary":"C:\\Users\\amans\\.cache\\firebase\\emulators\\dataconnect-emulator-2.17.2.exe","args":["--logtostderr","-v=2","dev","--listen=127.0.0.1:9399,[::1]:9399","--config_dir=C:\\Users\\amans\\Desktop\\salesPro\\dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"C:\\\\Users\\\\amans\\\\.cache\\\\firebase\\\\emulators\\\\dataconnect-emulator-2.17.2.exe\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=127.0.0.1:9399,[::1]:9399\",\"--config_dir=C:\\\\Users\\\\amans\\\\Desktop\\\\salesPro\\\\dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to \u001b[1mdataconnect-debug.log\u001b[22m"}}
+[info] i  dataconnect: Started up Postgres server, listening on {"address":"127.0.0.1","family":"IPv4","port":5432} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Started up Postgres server, listening on {\"address\":\"127.0.0.1\",\"family\":\"IPv4\",\"port\":5432}"}}
+[debug] [2025-11-22T20:38:18.723Z] [Data Connect] Connecting to postgres://127.0.0.1:5432/fdcdb?sslmode=disable}...
+[debug] [2025-11-22T20:38:18.725Z] >>> [apiv2][query] POST http://127.0.0.1:9399/emulator/configure [none]
+[debug] [2025-11-22T20:38:18.726Z] >>> [apiv2][body] POST http://127.0.0.1:9399/emulator/configure {"connectionString":"postgres://127.0.0.1:5432/fdcdb?sslmode=disable","database":"fdcdb","serviceId":"salespro","maxOpenConnections":1}
+[debug] [2025-11-22T20:38:18.729Z] *** [apiv2] error from fetch(http://127.0.0.1:9399/emulator/configure, {"headers":{},"method":"POST","body":"{\"connectionString\":\"postgres://127.0.0.1:5432/fdcdb?sslmode=disable\",\"database\":\"fdcdb\",\"serviceId\":\"salespro\",\"maxOpenConnections\":1}"}): FetchError: request to http://127.0.0.1:9399/emulator/configure failed, reason: connect ECONNREFUSED 127.0.0.1:9399
+[debug] [2025-11-22T20:38:18.730Z] [Data Connect] Retrying connectToPostgress call (1 of 3 attempts): FirebaseError: Data Connect emulator: undefined
+[debug] [2025-11-22T20:38:18.819Z] I1122 20:38:18.819416   16040 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1122 20:38:18.819416   16040 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2025-11-22T20:38:18.958Z] I1122 20:38:18.958046   16040 control.go:94] [/emulator/salespro 1b6f] UpdateResources(): done
+Main schema: sources: schema\schema.gql [679B] 
+Connector "example": sources: example\queries.gql [612B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1122 20:38:18.958046   16040 control.go:94] [/emulator/salespro 1b6f] UpdateResources(): done\nMain schema: sources: schema\\schema.gql [679B] \nConnector \"example\": sources: example\\queries.gql [612B] \n"}}
+[debug] [2025-11-22T20:38:19.084Z] I1122 20:38:19.084764   16040 codegen.go:80] [connector "example" javascriptSdk] Generating sources into "C:\\Users\\amans\\Desktop\\salesPro\\src\\dataconnect-generated"
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1122 20:38:19.084764   16040 codegen.go:80] [connector \"example\" javascriptSdk] Generating sources into \"C:\\\\Users\\\\amans\\\\Desktop\\\\salesPro\\\\src\\\\dataconnect-generated\"\n"}}
+[debug] [2025-11-22T20:38:19.185Z] I1122 20:38:19.184422   16040 collector.go:107] schema extensions wrote into "C:\\Users\\amans\\Desktop\\salesPro\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\mutation.gql [16770B] prelude.gql [73219B] main\implicit.gql [2236B] main\input.gql [47982B] main\relation.gql [23832B] main\query.gql [6245B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1122 20:38:19.184422   16040 collector.go:107] schema extensions wrote into \"C:\\\\Users\\\\amans\\\\Desktop\\\\salesPro\\\\dataconnect\\\\.dataconnect\\\\schema\"\nGenerated sources: main\\mutation.gql [16770B] prelude.gql [73219B] main\\implicit.gql [2236B] main\\input.gql [47982B] main\\relation.gql [23832B] main\\query.gql [6245B] \n"}}
+[debug] [2025-11-22T20:38:19.266Z] I1122 20:38:19.265318   16040 collector.go:107] connector "example" javascriptSdk wrote into "C:\\Users\\amans\\Desktop\\salesPro\\src\\dataconnect-generated"
+Generated sources: esm\index.esm.js [1737B] react\index.d.ts [2083B] react\package.json [460B] react\esm\package.json [17B] README.md [20140B] .guides/setup.md [1682B] .guides/usage.md [2297B] index.d.ts [3748B] react\index.cjs.js [1717B] react\esm\index.esm.js [1612B] react\README.md [27157B] .guides/config.json [236B] esm\package.json [17B] index.cjs.js [2052B] package.json [863B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1122 20:38:19.265318   16040 collector.go:107] connector \"example\" javascriptSdk wrote into \"C:\\\\Users\\\\amans\\\\Desktop\\\\salesPro\\\\src\\\\dataconnect-generated\"\nGenerated sources: esm\\index.esm.js [1737B] react\\index.d.ts [2083B] react\\package.json [460B] react\\esm\\package.json [17B] README.md [20140B] .guides/setup.md [1682B] .guides/usage.md [2297B] index.d.ts [3748B] react\\index.cjs.js [1717B] react\\esm\\index.esm.js [1612B] react\\README.md [27157B] .guides/config.json [236B] esm\\package.json [17B] index.cjs.js [2052B] package.json [863B] \n"}}
+[debug] [2025-11-22T20:38:19.431Z] I1122 20:38:19.431948   16040 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+I1122 20:38:19.431948   16040 load.go:109] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1122 20:38:19.431948   16040 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation\nI1122 20:38:19.431948   16040 load.go:109] Finished reloading\n"}}
+[debug] [2025-11-22T20:38:19.433Z] I1122 20:38:19.433960   16040 dev.go:105] Listening on address (HTTP + gRPC): 127.0.0.1:9399
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1122 20:38:19.433960   16040 dev.go:105] Listening on address (HTTP + gRPC): 127.0.0.1:9399\n"}}
+[debug] [2025-11-22T20:38:19.434Z] I1122 20:38:19.433960   16040 dev.go:105] Listening on address (HTTP + gRPC): [::1]:9399
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1122 20:38:19.433960   16040 dev.go:105] Listening on address (HTTP + gRPC): [::1]:9399\n"}}
+[debug] [2025-11-22T20:38:20.742Z] [Data Connect] Connecting to postgres://127.0.0.1:5432/fdcdb?sslmode=disable}...
+[debug] [2025-11-22T20:38:20.743Z] >>> [apiv2][query] POST http://127.0.0.1:9399/emulator/configure [none]
+[debug] [2025-11-22T20:38:20.743Z] >>> [apiv2][body] POST http://127.0.0.1:9399/emulator/configure {"connectionString":"postgres://127.0.0.1:5432/fdcdb?sslmode=disable","database":"fdcdb","serviceId":"salespro","maxOpenConnections":1}
+[debug] [2025-11-22T20:38:25.448Z] I1122 20:38:25.448860   16040 control.go:94] [/emulator/salespro 70ec] UpdateResources(): done
+Main schema: sources: schema\schema.gql [679B] 
+Connector "example": sources: example\queries.gql [612B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1122 20:38:25.448860   16040 control.go:94] [/emulator/salespro 70ec] UpdateResources(): done\nMain schema: sources: schema\\schema.gql [679B] \nConnector \"example\": sources: example\\queries.gql [612B] \n"}}
+[debug] [2025-11-22T20:38:25.495Z] <<< [apiv2][status] POST http://127.0.0.1:9399/emulator/configure 200
+[debug] [2025-11-22T20:38:25.496Z] <<< [apiv2][body] POST http://127.0.0.1:9399/emulator/configure {}
+[debug] [2025-11-22T20:38:25.496Z] [Data Connect] Successfully connected to postgres://127.0.0.1:5432/fdcdb?sslmode=disable}
+[debug] [2025-11-22T20:38:25.516Z] >>> [apiv2][query] GET http://127.0.0.1:9399/emulator/info [none]
+[debug] [2025-11-22T20:38:25.520Z] <<< [apiv2][status] GET http://127.0.0.1:9399/emulator/info 200
+[debug] [2025-11-22T20:38:25.520Z] <<< [apiv2][body] GET http://127.0.0.1:9399/emulator/info {"version":"","services":[{"serviceId":"salespro","connectionString":"dbname='fdcdb' host='127.0.0.1' port='5432' sslmode='disable' dbname='fdcdb'"}]}
+[debug] [2025-11-22T20:38:25.528Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌────────────────┬────────────────┬─────────────────────────────────┐
+│ Emulator       │ Host:Port      │ View in Emulator UI             │
+├────────────────┼────────────────┼─────────────────────────────────┤
+│ Authentication │ 127.0.0.1:9099 │ http://127.0.0.1:4000/auth      │
+├────────────────┼────────────────┼─────────────────────────────────┤
+│ Firestore      │ 127.0.0.1:8080 │ http://127.0.0.1:4000/firestore │
+├────────────────┼────────────────┼─────────────────────────────────┤
+│ Data Connect   │ 127.0.0.1:9399 │ n/a                             │
+└────────────────┴────────────────┴─────────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500, 9150
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[warn] !  emulators: firebase-tools will drop support for Java version < 21 soon in firebase-tools@15. Please install a JDK at version 21 or above to get a compatible runtime. 
+[debug] [2025-11-22T20:38:43.719Z] Nov 22, 2025 8:38:43 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler initChannel
+INFO: Connected to new websocket client
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 22, 2025 8:38:43 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler initChannel\r\nINFO: Connected to new websocket client\r\n"}}
+[debug] [2025-11-22T20:39:26.323Z] Nov 22, 2025 8:39:26 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler channelClosed
+INFO: Websocket client disconnected
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 22, 2025 8:39:26 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler channelClosed\r\nINFO: Websocket client disconnected\r\n"}}
+[debug] [2025-11-22T20:39:26.419Z] Nov 22, 2025 8:39:26 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler initChannel
+INFO: Connected to new websocket client
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 22, 2025 8:39:26 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler initChannel\r\nINFO: Connected to new websocket client\r\n"}}
+[debug] [2025-11-22T20:42:25.263Z] Nov 22, 2025 8:42:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 22, 2025 8:42:25 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected HTTP/2 connection.\r\n"}}
+[debug] [2025-11-22T20:42:25.554Z] Multiple projectIds are not recommended in single project mode. Requested project ID test, but the emulator is configured for myport-c3a85. To opt-out of single project mode add/set the '"singleProjectMode": false' property in the firebase.json emulators config.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Multiple projectIds are not recommended in single project mode. Requested project ID test, but the emulator is configured for myport-c3a85. To opt-out of single project mode add/set the '\"singleProjectMode\": false' property in the firebase.json emulators config.\r\n"}}
+[debug] [2025-11-22T20:47:33.407Z] Nov 22, 2025 8:47:33 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 22, 2025 8:47:33 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2025-11-22T20:47:34.318Z] Multiple projectIds are not recommended in single project mode. Requested project ID salespro-226f8, but the emulator is configured for myport-c3a85. To opt-out of single project mode add/set the '"singleProjectMode": false' property in the firebase.json emulators config.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Multiple projectIds are not recommended in single project mode. Requested project ID salespro-226f8, but the emulator is configured for myport-c3a85. To opt-out of single project mode add/set the '\"singleProjectMode\": false' property in the firebase.json emulators config.\r\n"}}
+[debug] [2025-11-22T20:47:35.201Z] Nov 22, 2025 8:47:35 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 22, 2025 8:47:35 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2025-11-22T20:47:35.299Z] Nov 22, 2025 8:47:35 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 22, 2025 8:47:35 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2025-11-22T20:48:17.604Z] Nov 22, 2025 8:48:17 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 22, 2025 8:48:17 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2025-11-22T20:48:17.686Z] Nov 22, 2025 8:48:17 PM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 22, 2025 8:48:17 PM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2025-11-22T21:03:37.222Z] Nov 22, 2025 9:03:37 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler channelClosed
+INFO: Websocket client disconnected
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 22, 2025 9:03:37 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler channelClosed\r\nINFO: Websocket client disconnected\r\n"}}
+[debug] [2025-11-23T05:45:00.835Z] Nov 23, 2025 5:45:00 AM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler initChannel
+INFO: Connected to new websocket client
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 23, 2025 5:45:00 AM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketChannelHandler initChannel\r\nINFO: Connected to new websocket client\r\n"}}
+[debug] [2025-11-23T06:06:23.153Z] Nov 23, 2025 6:06:23 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 23, 2025 6:06:23 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2025-11-23T06:06:23.310Z] Multiple projectIds are not recommended in single project mode. Requested project ID salespro-226f8, but the emulator is configured for myport-c3a85. To opt-out of single project mode add/set the '"singleProjectMode": false' property in the firebase.json emulators config.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Multiple projectIds are not recommended in single project mode. Requested project ID salespro-226f8, but the emulator is configured for myport-c3a85. To opt-out of single project mode add/set the '\"singleProjectMode\": false' property in the firebase.json emulators config.\r\n"}}
+[debug] [2025-11-23T06:06:23.543Z] Nov 23, 2025 6:06:23 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 23, 2025 6:06:23 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2025-11-23T06:06:23.600Z] Nov 23, 2025 6:06:23 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 23, 2025 6:06:23 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2025-11-23T06:07:23.616Z] Nov 23, 2025 6:07:23 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 23, 2025 6:07:23 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2025-11-23T06:07:23.635Z] Nov 23, 2025 6:07:23 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Nov 23, 2025 6:07:23 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2025-11-23T06:08:18.491Z] Received signal SIGHUP 1
+[info]  
+[info] i  emulators: Received SIGHUP for the first time. Starting a clean shutdown. 
+[info] i  emulators: Please wait for a clean shutdown or send the SIGHUP signal again to stop right now. 
+[info] i  emulators: Shutting down emulators. {"metadata":{"emulator":{"name":"hub"},"message":"Shutting down emulators."}}
+[info] i  ui: Stopping Emulator UI {"metadata":{"emulator":{"name":"ui"},"message":"Stopping Emulator UI"}}
+[info] i  firestore: Stopping Firestore Emulator {"metadata":{"emulator":{"name":"firestore"},"message":"Stopping Firestore Emulator"}}
+[warn] !  Firestore Emulator has exited upon receiving signal: SIGINT 

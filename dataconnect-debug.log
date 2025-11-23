@@ -1,0 +1,16 @@
+I1122 20:38:18.819416   16040 load.go:31] Reloading schema and connectors...
+I1122 20:38:18.958046   16040 control.go:94] [/emulator/salespro 1b6f] UpdateResources(): done
+Main schema: sources: schema\schema.gql [679B] 
+Connector "example": sources: example\queries.gql [612B] 
+I1122 20:38:19.084764   16040 codegen.go:80] [connector "example" javascriptSdk] Generating sources into "C:\\Users\\amans\\Desktop\\salesPro\\src\\dataconnect-generated"
+I1122 20:38:19.184422   16040 collector.go:107] schema extensions wrote into "C:\\Users\\amans\\Desktop\\salesPro\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\mutation.gql [16770B] prelude.gql [73219B] main\implicit.gql [2236B] main\input.gql [47982B] main\relation.gql [23832B] main\query.gql [6245B] 
+I1122 20:38:19.265318   16040 collector.go:107] connector "example" javascriptSdk wrote into "C:\\Users\\amans\\Desktop\\salesPro\\src\\dataconnect-generated"
+Generated sources: esm\index.esm.js [1737B] react\index.d.ts [2083B] react\package.json [460B] react\esm\package.json [17B] README.md [20140B] .guides/setup.md [1682B] .guides/usage.md [2297B] index.d.ts [3748B] react\index.cjs.js [1717B] react\esm\index.esm.js [1612B] react\README.md [27157B] .guides/config.json [236B] esm\package.json [17B] index.cjs.js [2052B] package.json [863B] 
+I1122 20:38:19.431948   16040 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+I1122 20:38:19.431948   16040 load.go:109] Finished reloading
+I1122 20:38:19.433960   16040 dev.go:105] Listening on address (HTTP + gRPC): 127.0.0.1:9399
+I1122 20:38:19.433960   16040 dev.go:105] Listening on address (HTTP + gRPC): [::1]:9399
+I1122 20:38:25.448860   16040 control.go:94] [/emulator/salespro 70ec] UpdateResources(): done
+Main schema: sources: schema\schema.gql [679B] 
+Connector "example": sources: example\queries.gql [612B] 
